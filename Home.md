@@ -9,7 +9,13 @@ compressed files;it can handle special files like symbolic links ,devices,and FI
 ![lowntfs](https://user-images.githubusercontent.com/43165601/45927805-8ab4d680-bf56-11e8-9d98-96fffee2f37f.png)
 ## command option :
 o,
+
 Description
+
+volume mount point
+
+output:
+
 
 
 
